@@ -1,150 +1,154 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Samin Y. Chowdhury is a Computer Science Ph.D. candidate at Florida International University researching systems security, industrial control software, and network protocols.">
-  <meta name="author" content="Samin Yasar Chowdhury">
-  <meta name="color-scheme" content="dark light">
-  <title>Samin Y. Chowdhury | Systems Security Research</title>
-  <link rel="icon" href="assets/img/favicon.ico">
-  <link rel="stylesheet" href="portfolio.css">
-  <script src="portfolio.js" defer></script>
-</head>
-<body id="page-top">
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="#page-top" aria-label="Samin Yasar Chowdhury, home"><span aria-hidden="true">SYC<span class="brand-dot">.</span></span></a>
-      <nav class="site-nav" aria-label="Main navigation" id="site-nav">
-        <a href="#about">About</a>
-        <a href="#research">Selected Research</a>
-        <a href="#publications">Publications</a>
-        <a href="#experience">Experience</a>
-        <a href="#education">Education</a>
-        <a href="#honors-service">Honors &amp; Service</a>
-        <a href="#skills">Technical Skills</a>
-        <a href="#interests">Interests</a>
-      </nav>
-      <div class="header-actions">
-        <button class="icon-button" id="theme-toggle" type="button" hidden aria-label="Switch color theme" title="Switch color theme">
-          <svg class="sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
-          <svg class="moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 15.5A9 9 0 0 1 8.5 3.5a9 9 0 1 0 12 12Z"/></svg>
-        </button>
-        <button class="icon-button menu-toggle" id="menu-toggle" type="button" hidden aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation" title="Open navigation"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
-      </div>
-    </div>
-  </header>
-  <main id="main" class="container">
-    <section id="about" class="hero" aria-labelledby="name">
-      <div class="hero-copy">
-        <p class="location">FIU · Miami, Florida</p>
-        <h1 id="name">Samin Y. Chowdhury</h1>
-        <p class="intro">I build and evaluate tools for systems security, with a focus on industrial control software and network protocols. I’m a Computer Science Ph.D. candidate at Florida International University.</p>
-        <ul class="link-list profile-links">
-          <li><a class="button-link" href="https://github.com/csamin">GitHub <span aria-hidden="true">↗</span></a></li>
-          <li><a class="button-link" href="https://www.linkedin.com/in/csaminy/">LinkedIn <span aria-hidden="true">↗</span></a></li>
-          <!-- <li><a href="assets/resume.pdf">Résumé (PDF)</a></li> -->
-        </ul>
-      </div>
-      <div class="portrait"><img src="assets/img/profile.jpg" alt="Samin Yasar Chowdhury" width="240" height="240" fetchpriority="high" decoding="async"></div>
-    </section>
-    <section id="research" class="section" aria-labelledby="research-title">
-      <h2 id="research-title"><span class="section-number" aria-hidden="true">01 /</span>Selected Research</h2>
-      <div class="research-grid">
-        <article class="research-card">
-          <h3>SPECPLC <span>(Hardware-Aware Safety Verification)</span></h3>
-          <p>I developed a framework that checks whether programmable logic controller (PLC) software meets hardware-specific safety constraints. We evaluated it on 200 Structured Text programs across 14 PLC hardware models and tested how reliably hardware specifications extracted by a language model could be verified against vendor manuals.</p>
-          <ul class="link-list research-links"><li><a href="https://arxiv.org/abs/2612.09115">Read the SPECPLC preprint <span aria-hidden="true">↗</span></a></li></ul>
-        </article>
-        <article class="research-card">
-          <h3>SNFuzz <span>(Network Protocol Security Testing)</span></h3>
-          <p>I co-developed a testing tool for MQTT-SN gateways. Our team identified and responsibly disclosed a vulnerability in EMQX, and I presented the work at USENIX VehicleSec ’26.</p>
-          <ul class="link-list research-links"><li><a href="https://www.usenix.org/conference/vehiclesec26/presentation/de-la-pena">View the USENIX presentation <span aria-hidden="true">↗</span></a></li></ul>
-        </article>
-        <article class="research-card">
-          <h3>PLCHoney <span>(Open-Source Industrial Honeypot)</span></h3>
-          <p>I co-designed and open-sourced a honeypot built with virtual PLCs. The prototype lets researchers observe interactions with industrial control logic in a test environment.</p>
-          <ul class="link-list research-links"><li><a href="https://github.com/sys-ris3/PLCHoney">View the PLCHoney code <span aria-hidden="true">↗</span></a></li><li><a href="https://ieeexplore.ieee.org/document/10190640">Read the PLCHoney paper <span aria-hidden="true">↗</span></a></li></ul>
-        </article>
-      </div>
-    </section>
-    <section id="publications" class="section" aria-labelledby="pub-title">
-      <h2 id="pub-title"><span class="section-number" aria-hidden="true">02 /</span>Publications &amp; Preprints</h2>
-      <ul class="publication-list">
-        <li><div class="pub-year" aria-hidden="true">2026</div><div><h3><a href="https://arxiv.org/abs/2612.09115">SPECPLC: Hardware-Aware Safety Specification Generation and Validation for Programmable Logic Controllers.</a></h3><p><strong>Chowdhury, S. Y.</strong>, Garcia, L., Zhang, M., Uluagac, S., Zhu, W., &amp; Sun, R. (2026).</p><p class="venue">arXiv preprint.</p></div></li>
-        <li><div class="pub-year" aria-hidden="true">2026</div><div><h3><a href="https://www.usenix.org/conference/vehiclesec26/presentation/de-la-pena">WIP: SNFuzz: Gateway-Centric State-Oriented Fuzzing for MQTT-SN.</a></h3><p>de la Pena, C., <strong>Chowdhury, S. Y.</strong>, Rahman, M., Zhu, W., &amp; Sun, R. (2026).</p><p class="venue">USENIX VehicleSec ’26.</p></div></li>
-        <li><div class="pub-year" aria-hidden="true">2025</div><div><h3><a href="https://dl.acm.org/doi/full/10.1145/3733823.3764515">A Survey for MQTT Fuzzing.</a></h3><p><strong>Chowdhury, S. Y.</strong>, Sun, R., &amp; Dudley, B. (2025).</p><p class="venue">Workshop on Re-design Industrial Control Systems with Security, pp. 16-25.</p></div></li>
-        <li><div class="pub-year" aria-hidden="true">2023</div><div><h3><a href="https://ieeexplore.ieee.org/document/10190640">The Case for Virtual PLC-enabled Honeypot Design.</a></h3><p><strong>Chowdhury, S. Y.</strong>, Dudley, B., &amp; Sun, R. (2023).</p><p class="venue">IEEE European Symposium on Security and Privacy Workshops, pp. 351-357. <a class="code-link" href="https://github.com/sys-ris3/PLCHoney">Code <span aria-hidden="true">↗</span></a></p></div></li>
-        <li><div class="pub-year" aria-hidden="true">2023</div><div><h3><a href="https://ieeexplore.ieee.org/document/10190657">Unsafe Behavior Detection with Adaptive Contrastive Learning in Industrial Control Systems.</a></h3><p>Zheng, X., Wang, T., <strong>Chowdhury, S. Y.</strong>, Sun, R., &amp; Luo, D. (2023).</p><p class="venue">IEEE European Symposium on Security and Privacy Workshops, pp. 363-369.</p></div></li>
-      </ul>
-    </section>
-    <section id="experience" class="section" aria-labelledby="experience-title">
-      <h2 id="experience-title"><span class="section-number" aria-hidden="true">03 /</span>Experience</h2>
-      <ol class="timeline">
-        <li><div><h3>Graduate Research Assistant</h3><p class="institution">Knight Foundation School of Computing and Information Sciences, FIU</p><p>Miami, FL, USA</p></div><p class="date">Aug 2022 - Present</p></li>
-        <li><div><h3>Network Planner</h3><p class="institution">C&amp;A Services GmbH</p><p>Düsseldorf, Germany</p></div><p class="date">Jun 2021 - Aug 2022</p></li>
-        <li><div><h3>Research Assistant</h3><p class="institution">Lehrstuhl für Unternehmenslogistik, TU Dortmund</p><p>Dortmund, Germany</p></div><p class="date">Jan 2020 - May 2021</p></li>
-        <li><div><h3>Business Technology Analyst</h3><p class="institution">Eitekh</p><p>Dhaka, Bangladesh</p></div><p class="date">Dec 2018 - Jul 2019</p></li>
-      </ol>
-    </section>
-    <section id="education" class="section" aria-labelledby="education-title">
-      <h2 id="education-title"><span class="section-number" aria-hidden="true">04 /</span>Education</h2>
-      <ol class="timeline">
-        <li><div><h3>Florida International University</h3><p class="institution">Ph.D. in Computer Science</p><p>Research area: Systems security</p></div><p class="date">Aug 2022 - Present</p></li>
-        <li><div><h3>Florida International University</h3><p class="institution">M.S. in Computer Science</p><p>GPA: 3.9</p></div><p class="date">Aug 2022 - Apr 2026</p></li>
-        <li><div><h3>North South University</h3><p class="institution">B.S. in Computer Science and Engineering</p><p>GPA: 3.51</p></div><p class="date">May 2014 - Apr 2018</p></li>
-      </ol>
-    </section>
-    <section id="honors-service" class="section" aria-labelledby="honors-title">
-      <h2 id="honors-title"><span class="section-number" aria-hidden="true">05 /</span>Honors &amp; Service</h2>
-      <div class="honors-grid">
-        <div><h3 class="subsection-title">Fellowships &amp; Grants</h3><ul class="honors-list">
-          <li><span>Dissertation Fellowship, University Graduate School (FIU)</span><span class="date">Spring 2027 - Summer 2027</span></li>
-          <li><span>USENIX VehicleSec Travel Grant</span><span class="date">Aug 2026</span></li>
-          <li><span>Florida International University GPSC Travel Grant</span><span class="date">Oct 2025, Jul 2023</span></li>
-          <li><span>Best Paper Award, RICSS 2023 @ IEEE EuroS&amp;P</span><span class="date">Jul 2023</span></li>
-          <li><span>Florida International University KFSCIS Travel Award</span><span class="date">Jul 2023</span></li>
-        </ul></div>
-        <div><h3 class="subsection-title">Teaching &amp; Service</h3><ul class="service-list">
-          <li><strong>Teaching Assistant</strong>, FIU KFSCIS: Principles of Cybersecurity, Introduction to Artificial Intelligence</li>
-          <li><strong>Artifact Evaluation Committee</strong>: CCS 2026, IEEE S&amp;P 2027, NDSS 2027</li>
-          <li><strong>Mentor</strong>, REU Summer 2023</li>
-        </ul></div>
-      </div>
-    </section>
-    <section id="skills" class="section" aria-labelledby="skills-title">
-      <h2 id="skills-title"><span class="section-number" aria-hidden="true">06 /</span>Technical Skills</h2>
-      <dl class="skills-grid">
-        <div><dt>Security Testing</dt><dd><span>AFL++</span><span>syzkaller</span><span>KLEE</span></dd></div>
-        <div><dt>Programming</dt><dd><span>Python</span><span>C</span><span>C++</span><span>Bash</span></dd></div>
-        <div><dt>Industrial Systems</dt><dd><span>IEC 61131-3</span><span>matIEC</span><span>Modbus</span></dd></div>
-        <div><dt>Systems &amp; Tools</dt><dd><span>Linux</span><span>Docker</span><span>FEMU</span><span>Wireshark</span></dd></div>
-      </dl>
-    </section>
-    <!-- Earlier Projects (previously hidden; retained for future editing)
-    <section id="projects">
-      <h2>Earlier Projects</h2>
-      <article><h3>Autonomous Robot</h3><p>Built an autonomous robot using simultaneous localization and mapping (SLAM). The robot creates a 2D map and localizes itself while navigating to a destination and avoiding obstacles. It runs on ROS and Ubuntu.</p></article>
-      <article><h3>Job Shop Scheduling with Reinforcement Learning</h3><p>Applied reinforcement learning to job shop scheduling with limited resources and visualized the results in a Flask web app using D3.js.</p></article>
-      <article><h3>Data Maintenance Dashboard and UI Prototyping</h3><p>Built an OO ALV dashboard prototype for a customer. Implemented record locking to prevent simultaneous edits, using Dialog Programming, Screen Painter, and the CL_GUI_ALV_GRID class.</p></article>
-      <article><h3>Fall Detection Device</h3><p>Built a fall detection device that combines force-sensitive resistor readings with posture data from an inertial measurement unit.</p></article>
-    </section>
-    -->
-    <section id="interests" class="section" aria-labelledby="interests-title">
-      <h2 id="interests-title"><span class="section-number" aria-hidden="true">07 /</span>Interests</h2>
-      <p class="interests-copy">Apart from being an occasional nerd, I love to put my headphones on and listen to anything that soothes my ear. I binge watch series when I am procrastinating. Also, I play Ukulele (but only on my own so no one loses their mind 😀). I love to do city walks. I keep planning for my next trip even before I finish one.</p>
-      <ul class="link-list"><li><a href="https://twitter.com/csaminy">Twitter <span aria-hidden="true">↗</span></a></li></ul>
-      <div class="gallery">
-        <figure><a href="assets/img/porto_2022.png"><img src="assets/img/porto_2022.png" alt="Porto, Portugal" width="480" height="320" loading="lazy" decoding="async"></a><figcaption>Porto, Portugal</figcaption></figure>
-        <figure><a href="assets/img/lisbon_2023.png"><img src="assets/img/lisbon_2023.png" alt="Lisbon, Portugal" width="480" height="320" loading="lazy" decoding="async"></a><figcaption>Lisbon, Portugal</figcaption></figure>
-        <figure><a href="assets/img/taiwan_2025.jpg"><img src="assets/img/taiwan_2025.jpg" alt="Ruifang, Taiwan" width="480" height="320" loading="lazy" decoding="async"></a><figcaption>Ruifang, Taiwan</figcaption></figure>
-      </div>
-    </section>
-    <!-- Tools (previously hidden; retained for future editing)
-    <section id="tools"><h2>Tools</h2><p><a href="https://www.connectedpapers.com/">Connected Papers</a> helps me find related research and explore how papers connect.</p></section>
-    -->
-  </main>
-  <footer class="site-footer container"><p>Created by Samin © 2026</p><a href="#page-top">Back to top <span aria-hidden="true">↑</span></a></footer>
-</body>
-</html>
+/* Graphite portfolio — native CSS, no external fonts or libraries. */
+:root {
+  color-scheme: dark;
+  --bg: #0d1117;
+  --surface: #161b22;
+  --surface-hover: #1b222c;
+  --ink: #e6edf3;
+  --muted: #a7b2c0;
+  --accent: #7dd3c7;
+  --border: #303943;
+  --line: #252e38;
+  --header: #0d1117;
+  --mono: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace;
+  --sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --width: 1140px;
+  --gutter: clamp(18px, 4vw, 44px);
+  --header-offset: 88px;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) { color-scheme: light; --bg:#fafaf8; --surface:#fff; --surface-hover:#f1f5f4; --ink:#17202a; --muted:#52606d; --accent:#176b66; --border:#d4dce0; --line:#dfe5e6; --header:#fafaf8; }
+}
+:root[data-theme="light"] { color-scheme: light; --bg:#fafaf8; --surface:#fff; --surface-hover:#f1f5f4; --ink:#17202a; --muted:#52606d; --accent:#176b66; --border:#d4dce0; --line:#dfe5e6; --header:#fafaf8; }
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-padding-top: var(--header-offset); }
+body { margin:0; background:var(--bg); color:var(--ink); font: 16px/1.65 var(--sans); overflow-wrap:break-word; }
+button { font:inherit; color:inherit; }
+a { color:var(--accent); text-underline-offset: .22em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible, button:focus-visible { outline:2px solid var(--accent); outline-offset:4px; border-radius:3px; }
+img { display:block; max-width:100%; }
+h1,h2,h3,p,figure,dl,dd { margin:0; }
+h1,h2,h3 { line-height:1.22; letter-spacing:-.025em; }
+h3 { font-size:1.125rem; font-weight:650; }
+strong { font-weight:650; color:var(--ink); }
+.container,.header-inner { width:min(100%,var(--width)); margin-inline:auto; padding-inline:var(--gutter); }
+.skip { position:fixed; z-index:10; top:8px; left:8px; padding:10px 14px; background:var(--surface); transform:translateY(-160%); }
+.skip:focus { transform:none; }
+.site-header { position:sticky; top:0; z-index:5; background:var(--header); border-bottom:1px solid var(--line); }
+.header-inner { min-height:68px; display:flex; align-items:center; gap:22px; }
+.brand { color:var(--ink); font:700 1.32rem/1 var(--mono); letter-spacing:-.08em; text-decoration:none; padding-block:12px; flex:none; }
+.brand-dot { color:var(--accent); }
+.site-nav { display:flex; align-items:center; justify-content:flex-end; flex:1; gap:clamp(8px,1.25vw,18px); }
+.site-nav a { font-size:.79rem; line-height:1.35; color:var(--muted); text-decoration:none; font-weight:550; padding:12px 0; white-space:nowrap; }
+.site-nav a:hover,.site-nav a[aria-current="location"] { color:var(--accent); }
+.header-actions { display:flex; align-items:center; gap:8px; flex:none; }
+.icon-button { display:grid; place-items:center; width:44px; height:44px; border:1px solid var(--border); border-radius:7px; background:var(--surface); cursor:pointer; }
+.icon-button:hover { color:var(--accent); background:var(--surface-hover); }
+.menu-toggle { display:none; }
+.moon { display:none; }
+:root[data-theme="light"] .moon { display:block; }
+:root[data-theme="light"] .sun { display:none; }
+@media (prefers-color-scheme:light) { :root:not([data-theme]) .moon { display:block; } :root:not([data-theme]) .sun { display:none; } }
+.hero { display:grid; grid-template-columns:minmax(0,1fr) 192px; gap:clamp(30px,7vw,84px); align-items:center; padding-block:clamp(48px,7vw,84px); }
+.location { font:500 .83rem/1.5 var(--mono); color:var(--accent); margin-bottom:15px; }
+h1 { font-size:clamp(2rem,4.8vw,3.15rem); font-weight:740; letter-spacing:-.047em; margin-bottom:20px; }
+.intro { font-size:clamp(1rem,1.8vw,1.14rem); color:var(--muted); max-width:64ch; }
+.portrait { padding:6px; border:1px solid var(--border); border-radius:12px; background:var(--surface); position:relative; }
+.portrait img { width:100%; height:auto; aspect-ratio:1; object-fit:cover; border-radius:7px; }
+.link-list { display:flex; flex-wrap:wrap; gap:8px 14px; padding:0; margin:0; list-style:none; }
+.profile-links { margin-top:24px; }
+.button-link { display:inline-flex; min-height:44px; align-items:center; gap:18px; border:1px solid var(--border); border-radius:6px; padding:8px 14px; background:var(--surface); color:var(--ink); font-size:.91rem; font-weight:550; text-decoration:none; }
+.button-link span { color:var(--accent); }
+.button-link:hover { border-color:var(--accent); background:var(--surface-hover); }
+.section { border-top:1px solid var(--line); padding-block:clamp(34px,5vw,53px); }
+.section h2 { display:flex; gap:13px; align-items:baseline; margin-bottom:25px; font-size:clamp(1.35rem,3vw,1.75rem); font-weight:700; }
+.section-number { flex:none; color:var(--accent); font:500 .78rem/1 var(--mono); letter-spacing:0; }
+.research-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+.research-card { display:flex; flex-direction:column; min-width:0; border:1px solid var(--border); border-top:2px solid var(--accent); border-radius:8px; background:var(--surface); padding:clamp(17px,2vw,24px); }
+.research-card h3 { font-size:1.32rem; }
+.research-card h3 span { display:block; color:var(--muted); font-size:.87rem; letter-spacing:0; line-height:1.45; margin-top:6px; font-weight:550; }
+.research-card p { font-size:.94rem; line-height:1.7; color:var(--muted); margin-block:17px 22px; }
+.research-links { margin-top:auto; padding-top:15px; border-top:1px solid var(--border); display:grid; gap:7px; }
+.research-links a { font-size:.86rem; font-weight:600; display:inline-block; padding-block:5px; }
+.publication-list,.timeline,.honors-list,.service-list { list-style:none; padding:0; margin:0; }
+.publication-list li { display:grid; grid-template-columns:65px minmax(0,1fr); gap:13px; padding:19px 0; border-bottom:1px solid var(--line); }
+.publication-list li:first-child { padding-top:0; }
+.publication-list li:last-child { border-bottom:0; padding-bottom:0; }
+.pub-year,.date { color:var(--accent); font:500 .79rem/1.6 var(--mono); }
+.pub-year { padding-top:4px; }
+.publication-list h3 { font-size:1.075rem; line-height:1.4; margin-bottom:7px; }
+.publication-list h3 a { color:var(--ink); text-decoration:none; }
+.publication-list h3 a:hover { color:var(--accent); text-decoration:underline; }
+.publication-list p { color:var(--muted); font-size:.91rem; }
+.publication-list .venue { margin-top:3px; font-size:.86rem; }
+.code-link { margin-left:6px; }
+.timeline { border-left:1px solid var(--border); margin-left:5px; }
+.timeline li { position:relative; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:12px 28px; padding:0 0 25px 23px; }
+.timeline li:last-child { padding-bottom:0; }
+.timeline li::before { content:""; position:absolute; width:9px; height:9px; background:var(--accent); border:2px solid var(--bg); border-radius:50%; top:7px; left:-5px; box-shadow:0 0 0 1px var(--accent); }
+.timeline h3 { margin-bottom:5px; }
+.timeline p:not(.date) { font-size:.91rem; color:var(--muted); }
+.timeline .institution { color:var(--ink); }
+.timeline .date { white-space:nowrap; padding-top:2px; }
+.honors-grid { display:grid; grid-template-columns:1.2fr 1fr; gap:clamp(24px,5vw,55px); }
+.subsection-title { margin-bottom:14px; }
+.honors-list li { display:flex; flex-direction:column; gap:3px; padding:10px 0; border-bottom:1px solid var(--line); font-size:.94rem; }
+.honors-list li:first-child { padding-top:0; }
+.honors-list li:last-child { border:0; padding-bottom:0; }
+.service-list li { padding:0 0 15px 16px; position:relative; color:var(--muted); font-size:.94rem; }
+.service-list li::before { content:""; width:5px; height:5px; background:var(--accent); position:absolute; left:0; top:.65em; border-radius:50%; }
+.skills-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+.skills-grid > div { border:1px solid var(--border); border-radius:7px; padding:17px; }
+.skills-grid dt { font-size:.94rem; font-weight:650; margin-bottom:12px; }
+.skills-grid dd { display:flex; flex-wrap:wrap; gap:7px; }
+.skills-grid dd span { background:var(--surface); color:var(--accent); border:1px solid var(--border); border-radius:4px; padding:4px 9px; font:.81rem/1.5 var(--mono); max-width:100%; }
+.interests-copy { max-width:78ch; color:var(--muted); margin-bottom:12px; }
+.gallery { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin-top:24px; }
+.gallery figure { min-width:0; }
+.gallery a { display:block; overflow:hidden; border-radius:7px; border:1px solid var(--border); background:var(--surface); }
+.gallery img { width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; }
+.gallery figcaption { font:.76rem/1.5 var(--mono); color:var(--muted); margin-top:9px; }
+.site-footer { display:flex; justify-content:space-between; align-items:center; gap:16px; padding-block:24px 35px; color:var(--muted); font:.78rem/1.6 var(--mono); border-top:1px solid var(--line); }
+@media (max-width:1050px) {
+  .header-inner { flex-wrap:wrap; gap:0 15px; padding-block:10px; min-height:64px; justify-content:space-between; }
+  .header-actions { margin-left:auto; }
+  .site-nav { order:3; flex:0 0 100%; justify-content:flex-start; flex-wrap:wrap; gap:0 20px; padding-block:8px; }
+  .site-nav a { font-size:.9rem; min-height:44px; display:flex; align-items:center; white-space:normal; }
+  .js-ready .menu-toggle:not([hidden]) { display:grid; }
+  .js-ready .site-nav:not(.is-open) { display:none; }
+  .site-header:not(.enhanced) { position:static; }
+  .research-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (max-width:640px) {
+  .hero { grid-template-columns:1fr; gap:24px; padding-block:32px 38px; }
+  .portrait { grid-row:1; width:110px; border-radius:9px; }
+  .portrait img { border-radius:5px; }
+  .location { margin-bottom:9px; }
+  h1 { margin-bottom:14px; }
+  .profile-links { margin-top:18px; }
+  .research-grid,.honors-grid,.skills-grid { grid-template-columns:1fr; }
+  .research-card h3 span { display:inline; font-size:.86rem; margin-left:4px; }
+  .publication-list li { grid-template-columns:1fr; gap:5px; padding-block:17px; }
+  .pub-year { padding-top:0; }
+  .timeline li { grid-template-columns:1fr; gap:5px; padding-left:19px; }
+  .timeline .date { white-space:normal; padding-top:0; }
+  .gallery { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+  .site-nav { max-height:calc(100dvh - 85px); overflow-y:auto; }
+  .site-nav a { flex:0 0 calc(50% - 10px); }
+}
+@media (max-width:380px) { .gallery { grid-template-columns:1fr; } .site-footer { align-items:flex-start; flex-direction:column; gap:5px; } }
+@media (prefers-reduced-motion:no-preference) { html { scroll-behavior:smooth; } }
+@media print {
+  :root,:root[data-theme] { color-scheme:light; --bg:#fff; --ink:#111; --muted:#333; --accent:#111; --surface:#fff; --border:#ccc; --line:#ccc; }
+  .site-header,.skip,.portrait,.gallery,.site-footer a { display:none !important; }
+  .container { width:100%; padding-inline:0; }
+  .hero { display:block; padding-block:0 20px; }
+  .section { padding-block:18px; }
+  .research-grid { display:block; }
+  .research-card { margin-bottom:12px; }
+  .research-card,.publication-list li,.timeline li,.honors-list li { break-inside:avoid; }
+  a { color:#111; text-decoration:underline; }
+  .section h2 { break-after:avoid; }
+}
